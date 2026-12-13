@@ -6,7 +6,7 @@
   <title>Berthus Kopoin — Portfolio</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@700;800&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style2.css">
   <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-CMN1QN27Q0"></script>
@@ -18,20 +18,22 @@
       gtag('config', 'G-CMN1QN27Q0');
     </script>
 </head>
-<body>
-  <button class="menu-toggle">
-    ☰
-  </button>
+<body class="brand-page">
+  <main class="site-shell">
   <header class="navbar">
     <nav class="nav-container">
       <div class="logo">BrthsQuery<span class="logo-dot">.</span></div>
-      <div class="nav-links">
+      <button class="menu-toggle brand-menu-toggle" type="button" aria-expanded="false" aria-controls="portfolio-navigation" aria-label="Ouvrir le menu">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="nav-links" id="portfolio-navigation">
         <a href="../index.html">Accueil</a>
         <a href="apropos.html">À propos</a>
         <a href="competences.html">Compétences</a>
         <a href="portfolio.html">Portfolio</a>
         <a href="contact.html">Contact</a>
       </div>
+      <a class="brand-contact-button" href="contact.html">Parlons de votre projet</a>
     </nav>
   </header>
 
@@ -149,6 +151,7 @@
   <footer class="footer">
     <p>&copy; 2026 Berthus Kopoin. Tous droits réservés.</p>
   </footer>
-  <script src="mon script.js"></script>
+  </main>
+  <script src="../mon%20script.js"></script>
 </body>
 </html>

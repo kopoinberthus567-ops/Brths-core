@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Berthus Kopoin - Portfolio</title>
     <link rel="stylesheet" href="/Dossier pages/style2.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@700;800&display=swap" rel="stylesheet">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <!-- Google tag (gtag.js) -->
@@ -17,59 +18,75 @@
       gtag('config', 'G-CMN1QN27Q0');
     </script>
 </head>
-<body>
-    <button class="menu-toggle">
-    ☰
-    </button>
-    <!-- Navigation -->
-    <header class="navbar">
-        <nav class="nav-container">
-            <!-- Logo du site -->
-            <div class="logo">BrthsQuery<span class="logo-dot">.</span></div>  
-            <!-- Menu de navigation -->
-            <div class="nav-links">
-                <a href="index.html">Accueil</a>
-                <a href="/Dossier pages/apropos.html">À propos</a>
-                <a href="/Dossier pages/competences.html">Compétences</a>
-                <a href="/Dossier pages/portfolio.html">Portfolio</a>
-                <a href="/Dossier pages/contact.html">Contact</a>
-            </div>
-        </nav>
-    </header>
+<body class="home-page">
+    <main class="home-shell">
+        <div class="home-tech-stack" aria-label="Technologies principales">
+            <div class="tech-card tech-card-python"><span>Py</span></div>
+            <div class="tech-card tech-card-web"><span>&lt;/&gt;</span></div>
+            <div class="tech-card tech-card-git"><span>Git</span></div>
+        </div>
 
+        <div class="home-window">
+            <header class="home-navbar">
+                <a class="home-logo" href="index.html" aria-label="Retour à l'accueil">BrthsQuery<span>.</span></a>
+                <button class="menu-toggle home-menu-toggle" type="button" aria-expanded="false" aria-controls="home-navigation" aria-label="Ouvrir le menu">
+                    <span></span><span></span><span></span>
+                </button>
+                <nav class="home-nav-links" id="home-navigation" aria-label="Navigation principale">
+                    <a class="active" href="index.html">Accueil</a>
+                    <a href="/Dossier pages/apropos.html">À propos</a>
+                    <a href="/Dossier pages/competences.html">Compétences</a>
+                    <a href="/Dossier pages/portfolio.html">Portfolio</a>
+                    <a href="/Dossier pages/contact.html">Contact</a>
+                </nav>
+                <a class="home-contact-button" href="/Dossier pages/contact.html">Parlons de votre projet</a>
+            </header>
 
-    <!-- Contenu de la page d'accueil -->
-    <section id="home" class="section-hero"> 
-        <div class="hero-content">
-            <!-- Photo de profil et présentation -->
-            <div class="avatar">BK</div>
-            <h1 class="hero-title">Berthus Kopoin <br><span class="hero-accent">Dévéloppeur </span> Passionné de Code, d’Innovation et d’Impact</h1>
-            <p class="hero-role">Aussi passioné d'IA &amp; Data <br>"J'aime créer des solutions innovantes avec les dernières technologies."</p>
-            <!-- Boutons d'action -->
-            <div class="hero-buttons">
-                <a class="btn btn-primary" href="portfolio.html">Voir mon portfolio</a>
-                <a class="btn btn-outline" href="/fichier/cv_berthus.pdf" download>Télécharger mon CV</a>
-                <a class="btn btn-outline" href="contact.html">Me Contacter</a>
-            </div>
-            <div class="stats">
-                <div class="stat-item">
-                    <div class="stat-num">2</div>
-                    <div class="stat-label">Projets</div>
+            <section class="home-hero" aria-labelledby="home-title">
+                <div class="home-copy">
+                    <p class="home-kicker">Salut, moi c'est</p>
+                    <h1 id="home-title">Berthus <span>Kopoin.</span></h1>
+                    <p class="home-lead">
+                        Développeur en formation,<br>
+                        passionné par le code,<br>
+                        l'<strong>intelligence artificielle</strong><br>
+                        et l'<strong>innovation.</strong>
+                    </p>
+                    <p class="home-description">Je suis étudiant en Informatique Développeur d'Applications. J'apprends à concevoir des solutions numériques, à développer des applications web et à explorer les possibilités offertes par l'intelligence artificielle et la Data.</p>
+                    <p class="home-specialties">
+                        <span>Développement web</span><b>✳</b><span>Python</span><b>✳</b><span>IA &amp; Data</span>
+                    </p>
                 </div>
-                <div class="stat-item">
-                    <div class="stat-num">4+</div>
-                    <div class="stat-label">Technologies Acquises</div>
+
+                <div class="home-portrait" aria-label="Portrait de profil">
+                    <div class="portrait-shape portrait-shape-diamond"></div>
+                    <div class="portrait-shape portrait-shape-plus"></div>
+                    <div class="portrait-circle">
+                        <span>BK</span>
+                    </div>
                 </div>
-                <div class="stat-item">
-                    <div class="stat-num">1+</div>
-                    <div class="stat-label">Années d'expérience</div>
+            </section>
+
+                         <div class="home-ticker" role="button" tabindex="0" aria-label="Masquer le bandeau des domaines d'intérêt">
+                <div class="home-ticker-track">
+                    <span>Développement web <b>✳</b></span>
+                    <span>Python <b>✳</b></span>
+                    <span>Intelligence artificielle <b>✳</b></span>
+                    <span>Data <b>✳</b></span>
+                    <span>Bases de données <b>✳</b></span>
+                    <span>Innovation <b>✳</b></span>
+                    <span>Technologies <b>✳</b></span>
+                    <span aria-hidden="true">Développement web <b>✳</b></span>
+                    <span aria-hidden="true">Python <b>✳</b></span>
+                    <span aria-hidden="true">Intelligence artificielle <b>✳</b></span>
+                    <span aria-hidden="true">Data <b>✳</b></span>
+                    <span aria-hidden="true">Bases de données <b>✳</b></span>
+                    <span aria-hidden="true">Innovation <b>✳</b></span>
+                    <span aria-hidden="true">Technologies <b>✳</b></span>
                 </div>
             </div>
         </div>
-    </section>
-    <footer class="footer">
-        <p>&copy; 2026 Berthus Kopoin. Tous droits réservés.</p>
-    </footer>
+    </main>
     <script src="mon script.js"></script>
 </body>
 </html>
